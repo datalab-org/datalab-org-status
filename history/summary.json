@@ -5,16 +5,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/purl.datalab-org.io.ico",
     "slug": "datalab-p-url-resolver",
     "status": "up",
-    "uptime": "96.10%",
+    "uptime": "96.11%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
-    "time": 533,
-    "timeDay": 450,
-    "timeWeek": 546,
+    "time": 532,
+    "timeDay": 430,
+    "timeWeek": 524,
     "timeMonth": 510,
-    "timeYear": 524,
+    "timeYear": 523,
     "dailyMinutesDown": {
       "2026-03-10": 44
     }
